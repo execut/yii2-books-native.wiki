@@ -1,3 +1,3 @@
 Please, select language:
-* [English](english)
-* [Russian](russian)
+* [English](English)
+* [Russian](Русский)
